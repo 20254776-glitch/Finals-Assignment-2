@@ -1,0 +1,37 @@
+body{
+    background-color:rgb(177, 99, 173);
+    font-family: verdana;
+    text-align: center;
+}
+header{
+    font-family: georgia;
+    background-color:rgb(218, 167, 187);
+    color:darkgreen;
+    padding: 1.5%;
+    border: 2px solid black;
+}
+header p{
+    background-color:rgb(218, 167, 187) ;
+}
+body #home{
+    margin-top: 2%;
+    margin-bottom: 1.5%;
+    background-color:rgb(218, 167, 187);
+    padding: 0.5%;
+    border: 2px solid black;
+
+}
+body #attractions{
+    margin-top: 2%;
+    margin-bottom: 1.5%;
+    background-color:rgb(218, 167, 187);
+    padding: 0.5%;
+    border: 2px solid black;
+}
+body #hom{
+    margin-top: 2%;
+    margin-bottom: 1.5%;
+    background-color:rgb(218, 167, 187);
+    padding: 0.5%;
+    border: 2px solid black;
+}
